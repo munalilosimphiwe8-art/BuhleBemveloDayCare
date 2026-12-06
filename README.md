@@ -8,6 +8,8 @@ BuhleBemvelo Day Care is a child development centre based in Orange Farm.
 This website provides information for parents/guardians about our programs, daily activities, enrolment, gallery and direct contact options.
 It is built as a multi-page website using HTML, CSS and JavaScript, and includes responsive design, SEO optimisation and JavaScript form validation.
 
+Netlify deploys the static pages and assets from `BuhlebemveloDayCare/`. Make website edits in that folder. The Expo starter app is not part of the published website.
+
 Pages Included
 Page	Description
 index.html	Home / landing page
